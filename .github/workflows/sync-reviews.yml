@@ -52,3 +52,11 @@ jobs:
         with:
           path: public
       - uses: actions/deploy-pages@v4
+        id: deploy
+        continue-on-error: true
+      - name: Yayın başarısızsa bekle
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - name: Yayını yeniden dene
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
