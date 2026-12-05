@@ -1,14 +1,27 @@
 {
- "updatedAt": "2026-12-05T11:11:25.441Z",
+ "updatedAt": "2026-12-05T13:27:05.167Z",
  "source": "places",
  "place": {
   "name": "Efendioğlu Gurme Market",
   "mapsUri": "https://maps.google.com/?cid=866895817036598945&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "writeReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ0dOMWrfmMRURoQ69DyfVBww",
   "rating": 4.9,
-  "count": 686
+  "count": 687
  },
  "reviews": [
+  {
+   "id": "legacy:Sibel Direybatoğulları:1796476102",
+   "author": "Sibel Direybatoğulları",
+   "authorUri": "https://www.google.com/maps/contrib/115001891080811675381/reviews",
+   "photo": "https://lh3.googleusercontent.com/a/ACg8ocKbdSsxzPtHCO4ISaIVjODsvFQmRa75laj00Eozuie8dlpWJw=s128-c0x00000000-cc-rp-mo",
+   "rating": 5,
+   "text": "Müşteri memnuniyeti ve de ürün kalitesi harikaydı. 🙏Fatih bey ilginiz için çok teşekkür ederim.Bol kazançlar",
+   "publishTime": "2026-12-05T13:08:22.000Z",
+   "approxDate": false,
+   "relative": "geçen hafta içinde",
+   "source": "places",
+   "seenAt": "2026-12-05T13:27:05.163Z"
+  },
   {
    "id": "legacy:Ayşegül Börklü:1795861859",
    "author": "Ayşegül Börklü",
@@ -20,7 +33,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "legacy:furkan uyguç:1795510827",
@@ -33,7 +46,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "legacy:cahit serhat ateş:1795271796",
@@ -46,7 +59,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "legacy:H K:1795260657",
@@ -57,22 +70,22 @@
    "text": "Baki kardeşimize ilgisi için teşekkür ederiz Teşekkür ederiz",
    "publishTime": "2026-11-21T11:30:57.000Z",
    "approxDate": false,
-   "relative": "bir hafta önce",
+   "relative": "2 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
-   "id": "legacy:Ezgi G.:1795010938",
+   "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2poQldreFViSGR5U1ZjelozTk5MVkpIWTI1cFlXYxAB",
    "author": "Ezgi G.",
    "authorUri": "https://www.google.com/maps/contrib/111061115702910908054/reviews",
    "photo": "https://lh3.googleusercontent.com/a/ACg8ocK-OOvCnoGG8b5kzHtzxgweDFziXjzrmrludJTGMn0dFM8TTLw=s128-c0x00000000-cc-rp-mo-ba5",
    "rating": 5,
    "text": "Yorumlara bakarak tercih ettik ve memnun kaldık. Görevli genç arkadaşa teşekkür ederim bizimle çok ilgilendi. İzmirden geldik, bundan sonra siparişlerimde ilk tercihim burası olacak.",
-   "publishTime": "2026-11-18T14:08:58.000Z",
+   "publishTime": "2026-11-18T14:08:58.312740070Z",
    "approxDate": false,
    "relative": "2 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "legacy:Mikail Garip:1795003884",
@@ -111,7 +124,7 @@
    "approxDate": false,
    "relative": "3 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "seed-01",
@@ -161,7 +174,7 @@
    "approxDate": false,
    "relative": "bir ay önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xCS05VNHpiWGR1VkU5WVlqWmFlVTkzU1MxWFkzYxAB",
@@ -187,7 +200,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "seed-05",
@@ -261,7 +274,7 @@
    "approxDate": false,
    "relative": "6 ay önce",
    "source": "places",
-   "seenAt": "2026-12-05T11:11:25.436Z"
+   "seenAt": "2026-12-05T13:27:05.163Z"
   },
   {
    "id": "seed-09",
