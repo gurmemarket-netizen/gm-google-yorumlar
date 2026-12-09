@@ -1,14 +1,27 @@
 {
- "updatedAt": "2026-12-09T10:11:17.564Z",
+ "updatedAt": "2026-12-09T11:56:14.990Z",
  "source": "places",
  "place": {
   "name": "Efendioğlu Gurme Market",
   "mapsUri": "https://maps.google.com/?cid=866895817036598945&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "writeReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ0dOMWrfmMRURoQ69DyfVBww",
   "rating": 4.9,
-  "count": 687
+  "count": 688
  },
  "reviews": [
+  {
+   "id": "legacy:Doğukan Cebe:1796814010",
+   "author": "Doğukan Cebe",
+   "authorUri": "https://www.google.com/maps/contrib/107186452585098041537/reviews",
+   "photo": "https://lh3.googleusercontent.com/a/ACg8ocKrEy6pm-riLsZ_GRAshfjlC8s3u4gtql2kDm2hBEZ7DoOqYw=s128-c0x00000000-cc-rp-mo",
+   "rating": 5,
+   "text": "fatihe çok selamlar on numara adam. Antep fıstığına bayıldım tavsiyedir",
+   "publishTime": "2026-12-09T11:00:10.000Z",
+   "approxDate": false,
+   "relative": "geçen hafta içinde",
+   "source": "places",
+   "seenAt": "2026-12-09T11:56:14.985Z"
+  },
   {
    "id": "legacy:Sibel Direybatoğulları:1796476102",
    "author": "Sibel Direybatoğulları",
@@ -20,7 +33,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "legacy:Ayşegül Börklü:1795861859",
@@ -33,7 +46,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "legacy:furkan uyguç:1795510827",
@@ -46,7 +59,7 @@
    "approxDate": false,
    "relative": "2 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "legacy:cahit serhat ateş:1795271796",
@@ -59,7 +72,7 @@
    "approxDate": false,
    "relative": "2 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "legacy:H K:1795260657",
@@ -124,7 +137,7 @@
    "approxDate": false,
    "relative": "4 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "seed-01",
@@ -174,7 +187,7 @@
    "approxDate": false,
    "relative": "bir ay önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xCS05VNHpiWGR1VkU5WVlqWmFlVTkzU1MxWFkzYxAB",
@@ -187,7 +200,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pSTVZIcFRZM2h4VFhSTmIyRlNVazVLUTFCT1MwRRAB",
@@ -200,7 +213,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "seed-05",
@@ -274,7 +287,7 @@
    "approxDate": false,
    "relative": "6 ay önce",
    "source": "places",
-   "seenAt": "2026-12-09T10:11:17.560Z"
+   "seenAt": "2026-12-09T11:56:14.985Z"
   },
   {
    "id": "seed-09",
