@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:42:34.607Z",
+ "updatedAt": "2026-12-12T11:25:20.364Z",
  "source": "places",
  "place": {
   "name": "Efendioğlu Gurme Market",
@@ -20,7 +20,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "legacy:Selin Ünlü:1796819366",
@@ -33,7 +33,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "legacy:Doğukan Cebe:1796814010",
@@ -46,7 +46,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "legacy:Sibel Direybatoğulları:1796476102",
@@ -59,7 +59,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "legacy:Ayşegül Börklü:1795861859",
@@ -163,7 +163,7 @@
    "approxDate": false,
    "relative": "bir ay önce",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "seed-01",
@@ -213,7 +213,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xCS05VNHpiWGR1VkU5WVlqWmFlVTkzU1MxWFkzYxAB",
@@ -226,7 +226,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pSTVZIcFRZM2h4VFhSTmIyRlNVazVLUTFCT1MwRRAB",
@@ -239,7 +239,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "seed-05",
@@ -313,7 +313,7 @@
    "approxDate": false,
    "relative": "6 ay önce",
    "source": "places",
-   "seenAt": "2026-12-12T09:42:34.602Z"
+   "seenAt": "2026-12-12T11:25:20.361Z"
   },
   {
    "id": "seed-09",
