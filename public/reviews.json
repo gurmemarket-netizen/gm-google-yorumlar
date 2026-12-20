@@ -1,14 +1,40 @@
 {
- "updatedAt": "2026-12-20T12:29:41.994Z",
+ "updatedAt": "2026-12-20T18:31:58.531Z",
  "source": "places",
  "place": {
   "name": "Efendioğlu Gurme Market",
   "mapsUri": "https://maps.google.com/?cid=866895817036598945&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "writeReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ0dOMWrfmMRURoQ69DyfVBww",
   "rating": 4.9,
-  "count": 693
+  "count": 695
  },
  "reviews": [
+  {
+   "id": "legacy:Gamze Matur:1797770731",
+   "author": "Gamze Matur",
+   "authorUri": "https://www.google.com/maps/contrib/112858185736338712033/reviews",
+   "photo": "https://lh3.googleusercontent.com/a-/ALV-UjX6j7TxwhTIdElGKCDITqJi4xqWQhJVFxSODHcJSVLPC0of8zs1=s128-c0x00000000-cc-rp-mo",
+   "rating": 5,
+   "text": "Lezzet arıyorsanız tam yeri, Fatih bey çok ilgili ve güler yüzlüydü, teşekkür ederiz",
+   "publishTime": "2026-12-20T12:45:31.000Z",
+   "approxDate": false,
+   "relative": "geçen hafta içinde",
+   "source": "places",
+   "seenAt": "2026-12-20T18:31:58.525Z"
+  },
+  {
+   "id": "legacy:Bahar Yaşar:1797770555",
+   "author": "Bahar Yaşar",
+   "authorUri": "https://www.google.com/maps/contrib/108440109574729644648/reviews",
+   "photo": "https://lh3.googleusercontent.com/a-/ALV-UjU4fhLrlpi-738D3EYeo9uDhYXClMWijVIAStzHX9BqZFjeKUyBFQ=s128-c0x00000000-cc-rp-mo",
+   "rating": 5,
+   "text": "Fatih bey ürün üzerinden tanıtım ve tatlandırma yardımcı olmak üzerinden güzel bir performans sağlamıştır teşekkür ediyoruz",
+   "publishTime": "2026-12-20T12:42:35.000Z",
+   "approxDate": false,
+   "relative": "geçen hafta içinde",
+   "source": "places",
+   "seenAt": "2026-12-20T18:31:58.525Z"
+  },
   {
    "id": "legacy:Fatmanur Demirel:1797750670",
    "author": "Fatmanur Demirel",
@@ -20,7 +46,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "legacy:onrcan_11:1797164252",
@@ -33,7 +59,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "legacy:Funda Daşgın:1796824012",
@@ -46,20 +72,20 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
-   "id": "legacy:Selin Ünlü:1796819366",
+   "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT21aamQwdEpiMlZOVldoRGF6bEdZVTFRZVZKclRXYxAB",
    "author": "Selin Ünlü",
    "authorUri": "https://www.google.com/maps/contrib/105166187395862614343/reviews",
    "photo": "https://lh3.googleusercontent.com/a-/ALV-UjWepnEcVZ2hhdOzwzp8N2sPSTRuxc58O2cYC4tWAaf8GZNjKMY=s128-c0x00000000-cc-rp-mo",
    "rating": 5,
    "text": "İnternetten araştırıp yorumlarına bakarak geldim ve çok memnun kaldım. Özellikle çalışan Baki Bey bizimle ilgilendi ürünleri tanıttı ve ikramda bulundu kendisine ayrıca teşekkür ederiz. Gaziantep’e yolunuz düşerse muhakkak uğrayıp güvenle alışveriş yapabilirsiniz.",
-   "publishTime": "2026-12-09T12:29:26.000Z",
+   "publishTime": "2026-12-09T12:29:26.259280135Z",
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "legacy:Doğukan Cebe:1796814010",
@@ -189,7 +215,7 @@
    "approxDate": false,
    "relative": "bir ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "seed-01",
@@ -239,7 +265,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xCS05VNHpiWGR1VkU5WVlqWmFlVTkzU1MxWFkzYxAB",
@@ -252,7 +278,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pSTVZIcFRZM2h4VFhSTmIyRlNVazVLUTFCT1MwRRAB",
@@ -339,7 +365,7 @@
    "approxDate": false,
    "relative": "6 ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T12:29:41.989Z"
+   "seenAt": "2026-12-20T18:31:58.525Z"
   },
   {
    "id": "seed-09",
