@@ -1,14 +1,27 @@
 {
- "updatedAt": "2026-12-20T05:12:47.326Z",
+ "updatedAt": "2026-12-20T12:29:41.994Z",
  "source": "places",
  "place": {
   "name": "Efendioğlu Gurme Market",
   "mapsUri": "https://maps.google.com/?cid=866895817036598945&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "writeReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ0dOMWrfmMRURoQ69DyfVBww",
   "rating": 4.9,
-  "count": 692
+  "count": 693
  },
  "reviews": [
+  {
+   "id": "legacy:Fatmanur Demirel:1797750670",
+   "author": "Fatmanur Demirel",
+   "authorUri": "https://www.google.com/maps/contrib/107710796771883166810/reviews",
+   "photo": "https://lh3.googleusercontent.com/a/ACg8ocJMFCOOnoswM0KWjW-KVcDaiskesHVl9uxiikt-t8Q6R6EPCQ=s128-c0x00000000-cc-rp-mo",
+   "rating": 5,
+   "text": "Kaliteli ürünler, taze baharatlar, güler yüzlü hizmet ve uygun fiyat…Gönül rahatlığıyla tavsiye ederim. Fatih Bey’e de ilgi, alaka ve güler yüzü için ayrıca teşekkür ederim.",
+   "publishTime": "2026-12-20T07:11:10.000Z",
+   "approxDate": false,
+   "relative": "geçen hafta içinde",
+   "source": "places",
+   "seenAt": "2026-12-20T12:29:41.989Z"
+  },
   {
    "id": "legacy:onrcan_11:1797164252",
    "author": "onrcan_11",
@@ -18,9 +31,9 @@
    "text": "Yalovadan  sipariş verdim gelen Siparişleriniz den memnunum antepli fakkas",
    "publishTime": "2026-12-13T12:17:32.000Z",
    "approxDate": false,
-   "relative": "geçen hafta içinde",
+   "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "legacy:Funda Daşgın:1796824012",
@@ -33,7 +46,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "legacy:Selin Ünlü:1796819366",
@@ -46,7 +59,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "legacy:Doğukan Cebe:1796814010",
@@ -176,7 +189,7 @@
    "approxDate": false,
    "relative": "bir ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "seed-01",
@@ -226,7 +239,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xCS05VNHpiWGR1VkU5WVlqWmFlVTkzU1MxWFkzYxAB",
@@ -239,7 +252,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pSTVZIcFRZM2h4VFhSTmIyRlNVazVLUTFCT1MwRRAB",
@@ -326,7 +339,7 @@
    "approxDate": false,
    "relative": "6 ay önce",
    "source": "places",
-   "seenAt": "2026-12-20T05:12:47.323Z"
+   "seenAt": "2026-12-20T12:29:41.989Z"
   },
   {
    "id": "seed-09",
