@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T00:27:46.589Z",
+ "updatedAt": "2026-12-24T08:56:44.081Z",
  "source": "places",
  "place": {
   "name": "Efendioğlu Gurme Market",
@@ -20,7 +20,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "legacy:Bahar Yaşar:1797770555",
@@ -33,7 +33,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "legacy:Fatmanur Demirel:1797750670",
@@ -46,7 +46,7 @@
    "approxDate": false,
    "relative": "geçen hafta içinde",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "legacy:onrcan_11:1797164252",
@@ -59,7 +59,7 @@
    "approxDate": false,
    "relative": "bir hafta önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "legacy:Funda Daşgın:1796824012",
@@ -72,7 +72,7 @@
    "approxDate": false,
    "relative": "2 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT21aamQwdEpiMlZOVldoRGF6bEdZVTFRZVZKclRXYxAB",
@@ -85,7 +85,7 @@
    "approxDate": false,
    "relative": "2 hafta önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "legacy:Doğukan Cebe:1796814010",
@@ -192,19 +192,6 @@
    "seenAt": "2026-11-28T09:08:09.737Z"
   },
   {
-   "id": "legacy:Huseyin burak Koc:1795003689",
-   "author": "Huseyin burak Koc",
-   "authorUri": "https://www.google.com/maps/contrib/113912234089823927293/reviews",
-   "photo": "https://lh3.googleusercontent.com/a-/ALV-UjUOo1ZKS-Sli0NqvubDZon0T1T27UX1vZgru6bueULZOt7ytj-rWQ=s128-c0x00000000-cc-rp-mo",
-   "rating": 5,
-   "text": "Baki kardeşimiz çok iyi ilgilendi bizimle çok memnun kaldık hizmetten",
-   "publishTime": "2026-11-18T12:08:09.000Z",
-   "approxDate": false,
-   "relative": "geçen hafta içinde",
-   "source": "places",
-   "seenAt": "2026-11-24T07:40:49.705Z"
-  },
-  {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT25kbVR6VTVXbGxoZWxOYVdFaHZUMUpyUmtoQlJFRRAB",
    "author": "Yağmur Uçar",
    "authorUri": "https://www.google.com/maps/contrib/113308284204460477751/reviews",
@@ -215,7 +202,7 @@
    "approxDate": false,
    "relative": "bir ay önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "seed-01",
@@ -252,7 +239,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xCS05VNHpiWGR1VkU5WVlqWmFlVTkzU1MxWFkzYxAB",
@@ -265,7 +252,7 @@
    "approxDate": false,
    "relative": "2 ay önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pSTVZIcFRZM2h4VFhSTmIyRlNVazVLUTFCT1MwRRAB",
@@ -329,19 +316,6 @@
    "source": "seed"
   },
   {
-   "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT21nd1ZsOUhkMmsyY1UxdFExQk9XVzlaUld4ck5rRRAB",
-   "author": "AysegülKoçak Stüdyo",
-   "authorUri": "https://www.google.com/maps/contrib/117844679067322258628/reviews",
-   "photo": "https://lh3.googleusercontent.com/a-/ALV-UjUte8sr1cVWxeSM092p7StcTA3u0eSqI5TA8LpcnInXAj0UTAo=s128-c0x00000000-cc-rp-mo-ba2",
-   "rating": 5,
-   "text": "Gaziantepe ayak bastık efendioğlu baharatta bulduk kendimizi bu ilgili esnafı es geçmeyim imam bey ev çırağı Ali bize müthiş bir hizmet sundu buradan alın aldırın .",
-   "publishTime": "2026-06-08T15:52:50.996483297Z",
-   "approxDate": false,
-   "relative": "5 ay önce",
-   "source": "places",
-   "seenAt": "2026-11-24T05:23:49.171Z"
-  },
-  {
    "id": "places/ChIJ0dOMWrfmMRURoQ69DyfVBww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2poT1REVXRkRzh3ZEhjeU5GUTFZMm93TUZWT1EyYxAB",
    "author": "Seyfi Dertli",
    "authorUri": "https://www.google.com/maps/contrib/102271004827960621588/reviews",
@@ -352,7 +326,7 @@
    "approxDate": false,
    "relative": "6 ay önce",
    "source": "places",
-   "seenAt": "2026-12-24T00:27:46.582Z"
+   "seenAt": "2026-12-24T08:56:44.076Z"
   },
   {
    "id": "seed-09",
